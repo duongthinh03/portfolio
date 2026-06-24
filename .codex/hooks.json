@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Glob|Grep|Read|Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node 'D:\\DuongQuangThinh\\project\\Giong_noi_viet\\GIONG NOI VIET\\.codex\\hooks\\scout-block.js'"
+          }
+        ]
+      }
+    ]
+  }
+}

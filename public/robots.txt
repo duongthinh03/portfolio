@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://duongthinh03.github.io/portfolio/sitemap.xml
